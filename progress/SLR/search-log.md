@@ -288,4 +288,4 @@ After running: check all benchmark papers (validation half P001, P004, P009, P01
 - Tier cells of F003 (excluded, tier removed) and F017 (included, tier set to transferable) were corrected by the author after the comparison; no decision changed.
 - Protocol criteria and reasons were not changed after the pilot.
 - AI assistance (PRISMA 2020 item 8): see protocol v0.6, section 7. The AI decisions were used only to compare, not to make or change any decision. The author made and verified all final decisions.
-- Retrieval rule added in protocol v0.7 (routes to try, and records still missing at the end of the stage counted as reports not retrieved, reason 1). The 12 pilot records without a full text stay open until then.
+- Retrieval rule added in protocol v0.7 (required routes: library and open access; optional: interlibrary loan and author request; records still missing at the end of the stage counted as reports not retrieved, reason 1). The 12 pilot records without a full text stay open until then.
