@@ -290,3 +290,8 @@ After running: check all benchmark papers (validation half P001, P004, P009, P01
 - Protocol criteria and reasons were not changed after the pilot.
 - AI assistance (PRISMA 2020 item 8): see protocol v0.6, section 7. The AI decisions were used only to compare, not to make or change any decision. The author made and verified all final decisions.
 - Retrieval rule added in protocol v0.7 (required routes: library and open access; optional: interlibrary loan and author request; records still missing at the end of the stage counted as reports not retrieved, reason 1). The 12 pilot records without a full text were searched on 23/11/2026 and are provisionally counted as not retrieved.
+
+### Screening plan for the remaining 158 records (protocol v0.8, 23/11/2026)
+
+- Batches of 20 in the order core, transferable, no tier; borderline rule and `borderline` note as in protocol section 7.
+- No second human reviewer (none available); the author makes all decisions at both stages. This is a limitation to report. A seeded random sample of about 20% of the records with a full text (including some excluded records) is screened independently by the AI assistant, sealed until the author has decided, and the agreement is reported as counts. The AI never changes a decision. The earlier note that a second reviewer should check a sample of the excluded records (consistency check, 10/11/2026) is replaced by this sample, which includes excluded records.

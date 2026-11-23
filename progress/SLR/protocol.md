@@ -1,7 +1,7 @@
 # SLR protocol: platform layout and boarding/alighting dynamics at multi-berth BRT stations
 
 - status: DRAFT (Steps 1-2 in progress, not registered)
-- version: 0.7
+- version: 0.8
 - date: 2026-11-23
 - guideline: Systematic Literature Review Guide: Boarding & Alighting at BRT Stations (PRISMA 2020 reporting, Wohlin 2014 snowballing)
 - change log: record every change to this protocol below, with date and reason
@@ -15,6 +15,7 @@
 | 0.5 | 2026-11-18 | added the full-text screening procedure and its fixed exclusion reasons (section 7); companion reports of one study are counted once. Written after title/abstract screening and before any full text was read |
 | 0.6 | 2026-11-23 | added the disclosure of AI assistance in the selection process (PRISMA 2020 item 8), section 7. Written after the pilot comparison; no criterion or reason was changed |
 | 0.7 | 2026-11-23 | added the rule for retrieving full texts and for reports not retrieved (section 7), after the pilot showed that 12 of 20 full texts were not found at first. Required routes: library and open access; optional: interlibrary loan and author request (wording settled the same day, before any record was judged under the rule). No criterion or reason was changed |
+| 0.8 | 2026-11-23 | no second human reviewer (none available): all screening decisions are made by the author, and an AI comparison on a seeded sample replaces the second-reviewer check; borderline rule and batch plan for the remaining 158 records added (section 7); AI disclosure extended. Written after the pilot and before the remaining records were screened. Limitation: single reviewer |
 
 ## 1. Background and aim
 
@@ -71,17 +72,20 @@ This SLR establishes what is already known and what is missing. It does not repl
 
 ## 7. Selection, appraisal, extraction and synthesis
 
-- screening: title/abstract, then full text, with exclusion reasons recorded; a second reviewer screens a 10-20% random sample and kappa is reported
+- screening: title/abstract, then full text, with exclusion reasons recorded; one reviewer (the author) makes all decisions at both stages; no second human reviewer was available (changed in v0.8, limitation). A check by an AI assistant on a random sample replaces the second-reviewer check (see below)
 - quality appraisal: one custom checklist applied to every included study (see below)
 - full-text screening (added in v0.5): the 178 records kept after title/abstract screening (176 distinct studies) are read in full against section 5, using `fulltext_sheet.xlsx`
     - pilot: the first 20 records (random, seed 20261118) are screened first; if the reasons or criteria need clarifying, update this protocol (new version, change log) before the rest are screened
     - order after the pilot: core tier first, then transferable, then records without a tier (the tier is settled at full text)
     - one reason per excluded record, from this fixed list: (1) full text not available; (2) no boarding/alighting analysis at a platform-vehicle interface; (3) none of the outcomes of interest reported (layout effect, crowd measure, movement model, boarding/alighting time); (4) not a primary study (review, commentary, editorial); (5) duplicate report of another included study; (6) insufficient detail to extract or appraise; (7) other, explained in the notes
     - retrieval of full texts (added in v0.7): for each record, required routes, tried once and noted in `ft_notes`: (1) institutional library access; (2) an open-access copy (Google Scholar, repository, publisher page). Optional routes, used if time allows: (3) interlibrary loan; (4) a request to the author. If no route tried works by the end of the full-text stage, set `full_text_found` = no with reason 1, and count the record as "reports not retrieved" in the PRISMA 2020 flow diagram (not as a full-text exclusion). Before that date a record without a full text stays open. The number not retrieved is reported in the limitations
+    - batches (v0.8): the remaining 158 records are screened in batches of 20, in the order core, transferable, no tier; appraisal rows are filled for included studies after each batch
+    - borderline rule (v0.8): include only if the main outcome is boarding or alighting flow, time or layout effect at the vehicle interface; car choice, or a pure dwell-time model without platform context, is excluded (reason 2). Mark such records `borderline` in `ft_notes`
+    - AI comparison on a sample (v0.8): a seeded random sample of about 20% of the records with a full text, including some excluded records, is screened independently by the AI assistant after the author has decided and with its decisions kept sealed until then. Agreement is reported as counts (kappa only if the sample is large enough); each disagreement is resolved by the author, and the AI never changes a decision. This is an AI comparison, not an independent human second reviewer
     - companion reports of one study (a conference version of a journal paper) are linked and counted once; the journal version is the main study (S354 with S407, S051 with S423)
-    - the second reviewer screens a random sample at full text as well; the counts per reason feed the PRISMA 2020 flow diagram
+    - the counts per reason feed the PRISMA 2020 flow diagram
     - prior articles are screened like every other record; P011 is added through "other methods" and screened with the same reasons
-- use of AI in the selection process (added in v0.6, PRISMA 2020 item 8): full-text screening is done by the author. For the pilot batch of 7 full-text reports (F003, F004, F005, F008, F010, F012, F017), an AI assistant (Claude) independently screened the same reports, and its decisions were kept sealed until the author had recorded his or her own. The AI decisions were used only to compare against the author's, to find disagreements, and were not used to make or change any decision. The author made and verified all final decisions. The AI did not screen records for any other purpose at this stage; if this changes, update this section (new version, change log)
+- use of AI in the selection process (added in v0.6, PRISMA 2020 item 8): full-text screening is done by the author. For the pilot batch of 7 full-text reports (F003, F004, F005, F008, F010, F012, F017) and, from v0.8, for a random sample of about 20% of the remaining full-text reports, an AI assistant (Claude) independently screens the same reports, and its decisions were kept sealed until the author had recorded his or her own. The AI decisions were used only to compare against the author's, to find disagreements, and were not used to make or change any decision. The author made and verified all final decisions. The AI does not screen records for any other purpose at this stage; if this changes, update this section (new version, change log)
 - extraction form: to be piloted on 3-5 papers
 - synthesis: descriptive mapping and thematic synthesis, analyzed separately for core and transferable tiers; PRISMA 2020 flow diagram
 
