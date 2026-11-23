@@ -279,3 +279,12 @@ After running: check all benchmark papers (validation half P001, P004, P009, P01
 - Blind agreement was 8 of 9. P008 (S496) was excluded at first with the reason "not boarding/alighting at a platform-vehicle interface", which was a screening error, and was corrected to include (transferable) after unblinding.
 - Other edits made after unblinding: the tier of S288 (P004) changed from core to transferable (conventional bus, protocol section 4); notes added on S219, S280, S317, S394, S403, S472 (system type). No other decision was changed.
 - Deviation to report in the paper: one decision was corrected after the key was opened, so the consistency check is not fully blind. Because of this error, the second reviewer should also check a sample of the excluded records.
+
+## Full-text screening: pilot batch (23/11/2026)
+
+- Pilot of 20 records (F001-F020, seed 20261118). Full texts found for 8 (F001, F003, F004, F005, F008, F010, F012, F017); 12 not yet retrieved (F002, F006, F007, F009, F011, F013-F016, F018-F020). Retrieval of these continues, and records still without full text at the end are excluded with reason 1.
+- Results for the 8 read so far: 4 included (F001, F004, F012, F017, all but F001 transferable tier) and 4 excluded, all with reason 2 (F003, F005, F008, F010). Final counts per reason are reported when the full-text stage ends.
+- Comparison with the AI assistant on 7 reports (F003, F004, F005, F008, F010, F012, F017): the assistant screened them independently, sealed until the author had decided. Decisions agreed on 5 of 7 before discussion. The two disagreements were F005 (assistant: include, borderline; author: exclude) and F010 (assistant: include; author: exclude). After discussion the author kept both exclusions. Kappa is not reported for 7 papers.
+- Tier cells of F003 (excluded, tier removed) and F017 (included, tier set to transferable) were corrected by the author after the comparison; no decision changed.
+- Protocol criteria and reasons were not changed after the pilot.
+- AI assistance (PRISMA 2020 item 8): see protocol v0.6, section 7. The AI decisions were used only to compare, not to make or change any decision. The author made and verified all final decisions.

@@ -1,8 +1,8 @@
 # SLR protocol: platform layout and boarding/alighting dynamics at multi-berth BRT stations
 
 - status: DRAFT (Steps 1-2 in progress, not registered)
-- version: 0.5
-- date: 2026-11-18
+- version: 0.6
+- date: 2026-11-23
 - guideline: Systematic Literature Review Guide: Boarding & Alighting at BRT Stations (PRISMA 2020 reporting, Wohlin 2014 snowballing)
 - change log: record every change to this protocol below, with date and reason
 
@@ -13,6 +13,7 @@
 | 0.3 | 2026-10-21 | quality appraisal set to a custom 5-question checklist; OSF registration skipped at this stage |
 | 0.4 | 2026-10-30 | review articles (literature reviews, systematic reviews and other secondary studies) are excluded as evidence, with the screening reason "review article (secondary study)"; relevant reviews are kept for backward snowballing and the gap discussion. Decided during title/abstract screening, before any record was judged |
 | 0.5 | 2026-11-18 | added the full-text screening procedure and its fixed exclusion reasons (section 7); companion reports of one study are counted once. Written after title/abstract screening and before any full text was read |
+| 0.6 | 2026-11-23 | added the disclosure of AI assistance in the selection process (PRISMA 2020 item 8), section 7. Written after the pilot comparison; no criterion or reason was changed |
 
 ## 1. Background and aim
 
@@ -78,6 +79,7 @@ This SLR establishes what is already known and what is missing. It does not repl
     - companion reports of one study (a conference version of a journal paper) are linked and counted once; the journal version is the main study (S354 with S407, S051 with S423)
     - the second reviewer screens a random sample at full text as well; the counts per reason feed the PRISMA 2020 flow diagram
     - prior articles are screened like every other record; P011 is added through "other methods" and screened with the same reasons
+- use of AI in the selection process (added in v0.6, PRISMA 2020 item 8): full-text screening is done by the author. For the pilot batch of 7 full-text reports (F003, F004, F005, F008, F010, F012, F017), an AI assistant (Claude) independently screened the same reports, and its decisions were kept sealed until the author had recorded his or her own. The AI decisions were used only to compare against the author's, to find disagreements, and were not used to make or change any decision. The author made and verified all final decisions. The AI did not screen records for any other purpose at this stage; if this changes, update this section (new version, change log)
 - extraction form: to be piloted on 3-5 papers
 - synthesis: descriptive mapping and thematic synthesis, analyzed separately for core and transferable tiers; PRISMA 2020 flow diagram
 
